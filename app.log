@@ -1,0 +1,522 @@
+2026-01-03 07:03:18,384 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:03:18,385 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:03:30,539 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:03:30] "GET / HTTP/1.1" 200 -
+2026-01-03 07:03:54,196 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:03:54] "GET / HTTP/1.1" 200 -
+2026-01-03 07:09:09,798 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:09:09,800 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:09:18,858 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:09:18] "GET / HTTP/1.1" 200 -
+2026-01-03 07:17:22,448 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:17:22,448 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:17:40,774 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:17:40] "GET / HTTP/1.1" 200 -
+2026-01-03 07:20:11,180 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:20:11,181 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:21:03,769 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:21:03] "GET / HTTP/1.1" 200 -
+2026-01-03 07:21:07,607 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:21:07] "GET / HTTP/1.1" 200 -
+2026-01-03 07:23:33,809 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:23:33,810 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:23:38,544 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:23:38] "GET / HTTP/1.1" 200 -
+2026-01-03 07:28:19,117 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:28:19,118 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:28:24,724 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:28:24] "GET / HTTP/1.1" 200 -
+2026-01-03 07:29:09,315 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 07:29:09,318 - __main__ - INFO - File uploaded: uploads\1767405549_My_Resume_1.pdf
+2026-01-03 07:29:09,387 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:09,388 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:09,388 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:09,388 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 07:29:11,388 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:11,389 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:11,389 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:11,390 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 07:29:14,390 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:14,395 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:14,395 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:14,396 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:14,396 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:29:14,403 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:29:14] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 07:37:26,328 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:37:26,330 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:37:28,861 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:37:28] "GET / HTTP/1.1" 200 -
+2026-01-03 07:42:24,168 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:42:24,169 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:42:26,253 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:42:26] "GET / HTTP/1.1" 200 -
+2026-01-03 07:42:39,004 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 07:42:39,019 - __main__ - INFO - File uploaded: uploads\1767406359_Jake_s_Resume__3__1.pdf
+2026-01-03 07:42:39,064 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:39,064 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:39,064 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:39,064 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 07:42:41,066 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:41,066 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:41,067 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:41,067 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 07:42:44,068 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:44,068 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:44,069 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:44,069 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:44,069 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:44,072 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:42:44] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 07:42:54,854 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 07:42:54,861 - __main__ - INFO - File uploaded: uploads\1767406374_MyResume.pdf
+2026-01-03 07:42:54,904 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:54,904 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:54,904 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:54,904 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 07:42:56,905 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:56,906 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:56,906 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:56,906 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 07:42:59,909 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:59,909 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:59,909 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:59,909 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:59,910 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:42:59,913 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:42:59] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 07:43:15,563 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 07:43:15,565 - __main__ - INFO - File uploaded: uploads\1767406395_My_Resume_1.pdf
+2026-01-03 07:43:15,616 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:15,616 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:15,616 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:15,616 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 07:43:17,616 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:17,617 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:17,617 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:17,617 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 07:43:20,617 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:20,618 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:20,618 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:20,618 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:20,619 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:43:20,622 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:43:20] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 07:44:06,688 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:44:06] "GET / HTTP/1.1" 200 -
+2026-01-03 07:44:09,077 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:44:09] "GET / HTTP/1.1" 200 -
+2026-01-03 07:44:09,243 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:44:09] "GET / HTTP/1.1" 200 -
+2026-01-03 07:44:10,473 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:44:10] "GET / HTTP/1.1" 200 -
+2026-01-03 07:44:10,675 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 07:44:10] "GET / HTTP/1.1" 200 -
+2026-01-03 07:48:20,536 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.2.0.2:8080
+2026-01-03 07:48:20,541 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 07:48:34,377 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 07:48:34] "GET / HTTP/1.1" 200 -
+2026-01-03 07:48:48,266 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 07:48:48,271 - __main__ - INFO - File uploaded: uploads\1767406728_My_Resume_1.pdf
+2026-01-03 07:48:48,329 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:48,329 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:48,329 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:48,329 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 07:48:50,330 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:50,330 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:50,330 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:50,330 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 07:48:53,335 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:53,336 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:53,336 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:53,336 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:53,337 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 07:48:53,344 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 07:48:53] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:05:05,112 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:05:05] "GET / HTTP/1.1" 200 -
+2026-01-03 08:05:25,415 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:05:25,443 - __main__ - INFO - File uploaded: uploads\1767407725_My_Resume_1.pdf
+2026-01-03 08:05:25,578 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:25,578 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:25,579 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:25,579 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:05:27,579 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:27,580 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:27,580 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:27,580 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:05:30,581 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:30,581 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:30,582 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:30,582 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:30,582 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:05:30,585 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:05:30] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:07:07,091 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:07:07,102 - __main__ - INFO - File uploaded: uploads\1767407827_My_Resume_1.pdf
+2026-01-03 08:07:07,210 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:07,211 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:07,211 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:07,211 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:07:09,212 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:09,213 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:09,213 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:09,214 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:07:12,214 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:12,215 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:12,215 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:12,215 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:12,216 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:12,218 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:07:12] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:07:26,803 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:07:26,811 - __main__ - INFO - File uploaded: uploads\1767407846_My_Resume_1.pdf
+2026-01-03 08:07:26,926 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:26,926 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:26,926 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:26,926 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:07:28,927 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:28,927 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:28,928 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:28,928 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:07:31,928 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:31,929 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:31,929 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:31,929 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:31,929 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:31,932 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:07:31] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:07:48,532 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:07:48,545 - __main__ - INFO - File uploaded: uploads\1767407868_My_Resume_1.pdf
+2026-01-03 08:07:48,642 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:48,643 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:48,643 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:48,643 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:07:50,643 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:50,644 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:50,644 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:50,644 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:07:53,645 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:53,645 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:53,646 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:53,646 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:53,646 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:07:53,648 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:07:53] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:17:01,911 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:17:01] "GET / HTTP/1.1" 200 -
+2026-01-03 08:17:14,985 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:17:15,005 - __main__ - INFO - File uploaded: uploads\1767408434_My_Resume_1.pdf
+2026-01-03 08:17:15,106 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:15,107 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:15,107 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:15,107 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:17:17,108 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:17,108 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:17,108 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:17,109 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:17:20,109 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:20,109 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:20,110 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:20,110 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:20,110 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:20,112 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:17:20] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:17:45,388 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:17:45,394 - __main__ - INFO - File uploaded: uploads\1767408465_My_Resume_1.pdf
+2026-01-03 08:17:45,555 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:45,556 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:45,556 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:45,556 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:17:47,557 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:47,557 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:47,557 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:47,557 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:17:50,558 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:50,559 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:50,559 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:50,559 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:50,559 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:50,562 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:17:50] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:17:59,099 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:17:59,103 - __main__ - INFO - File uploaded: uploads\1767408479_My_Resume_1.pdf
+2026-01-03 08:17:59,185 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:59,186 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:59,187 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:17:59,188 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:18:01,189 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:01,189 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:01,189 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:01,190 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:18:04,191 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:04,192 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:04,192 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:04,192 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:04,193 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:18:04,195 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:18:04] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:20:11,055 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:20:11] "GET / HTTP/1.1" 200 -
+2026-01-03 08:20:20,450 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:20:20,458 - __main__ - INFO - File uploaded: uploads\1767408620_My_Resume_1.pdf
+2026-01-03 08:20:20,540 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:20,541 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:20,541 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:20,541 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:20:22,542 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:22,542 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:22,543 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:22,543 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:20:25,544 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:25,544 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:25,544 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:25,545 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:25,546 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:20:25,547 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:20:25] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:53:07,544 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:53:07] "GET / HTTP/1.1" 200 -
+2026-01-03 08:53:22,241 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:53:22,244 - __main__ - INFO - File uploaded: uploads\1767410602_My_Resume_1.pdf
+2026-01-03 08:53:22,346 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:22,347 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:22,347 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:22,347 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:53:24,348 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:24,348 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:24,348 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:24,348 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:53:27,349 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:27,349 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:27,350 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:27,350 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:27,350 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:53:27,353 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:53:27] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:55:38,636 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:55:38] "GET / HTTP/1.1" 200 -
+2026-01-03 08:55:51,055 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:55:51,059 - __main__ - INFO - File uploaded: uploads\1767410751_My_Resume_1.pdf
+2026-01-03 08:55:51,144 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:51,144 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:51,145 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:51,145 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:55:53,145 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:53,146 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:53,146 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:53,147 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:55:56,148 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:56,148 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:56,149 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:56,149 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:56,149 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:55:56,152 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:55:56] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 08:56:11,775 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 08:56:11,792 - __main__ - INFO - File uploaded: uploads\1767410771_My_Resume_1.pdf
+2026-01-03 08:56:11,886 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:11,887 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:11,887 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:11,887 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 08:56:13,888 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:13,889 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:13,889 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:13,889 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 08:56:16,890 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:16,891 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:16,891 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:16,891 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:16,891 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 08:56:16,894 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 08:56:16] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:00:33,099 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:00:33] "GET / HTTP/1.1" 200 -
+2026-01-03 09:00:51,679 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:00:51,682 - __main__ - INFO - File uploaded: uploads\1767411051_My_Resume_1.pdf
+2026-01-03 09:00:51,768 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:51,769 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:51,769 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:51,769 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:00:53,770 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:53,771 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:53,771 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:53,771 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:00:56,772 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:56,773 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:56,773 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:56,774 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:56,774 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:00:56,776 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:00:56] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:03:54,639 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:03:54] "GET / HTTP/1.1" 200 -
+2026-01-03 09:04:03,470 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:04:03,474 - __main__ - INFO - File uploaded: uploads\1767411243_My_Resume_1.pdf
+2026-01-03 09:04:03,541 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:03,542 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:03,542 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:03,542 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:04:05,543 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:05,544 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:05,544 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:05,544 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:04:08,545 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:08,546 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:08,546 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:08,546 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:08,546 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:04:08,548 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:04:08] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:05:40,167 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:05:40] "GET / HTTP/1.1" 200 -
+2026-01-03 09:05:58,468 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:05:58,471 - __main__ - INFO - File uploaded: uploads\1767411358_My_Resume_1.pdf
+2026-01-03 09:05:58,549 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:05:58,549 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:05:58,549 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:05:58,549 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:06:00,550 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:00,551 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:00,551 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:00,551 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:06:03,552 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:03,552 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:03,552 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:03,553 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:03,553 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:03,555 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:06:03] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:06:13,353 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:06:13,357 - __main__ - INFO - File uploaded: uploads\1767411373_My_Resume_1.pdf
+2026-01-03 09:06:13,453 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:13,454 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:13,454 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:13,454 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:06:15,455 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:15,456 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:15,456 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:15,456 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:06:18,457 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:18,457 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:18,458 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:18,458 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:18,458 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:18,461 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:06:18] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:06:26,495 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:06:26,501 - __main__ - INFO - File uploaded: uploads\1767411386_My_Resume_1.pdf
+2026-01-03 09:06:26,616 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:26,616 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:26,617 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:26,617 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:06:28,617 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:28,618 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:28,618 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:28,618 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:06:31,619 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:31,620 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:31,620 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:31,620 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:31,620 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:06:31,623 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:06:31] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:10:55,965 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:55] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:57,378 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:57] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:57,706 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:57] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:57,869 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:57] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,051 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,209 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,385 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,522 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,703 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:58,879 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:58] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:59,060 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:59] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:59,265 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:59] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:59,421 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:59] "GET / HTTP/1.1" 200 -
+2026-01-03 09:10:59,593 - werkzeug - INFO - 10.2.0.2 - - [03/Jan/2026 09:10:59] "GET / HTTP/1.1" 200 -
+2026-01-03 09:15:16,315 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:15:16] "GET / HTTP/1.1" 200 -
+2026-01-03 09:15:23,593 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:15:23,601 - __main__ - INFO - File uploaded: uploads\1767411923_My_Resume_1.pdf
+2026-01-03 09:15:23,694 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:23,694 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:23,695 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:23,695 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:15:25,696 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:25,697 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:25,697 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:25,698 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:15:28,698 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:28,699 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:28,699 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:28,699 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:28,699 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:15:28,702 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:15:28] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 09:38:01,997 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:38:01] "GET / HTTP/1.1" 200 -
+2026-01-03 09:38:12,331 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 09:38:12,352 - __main__ - INFO - File uploaded: uploads\1767413292_My_Resume_1.pdf
+2026-01-03 09:38:12,673 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:12,674 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:12,674 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:12,675 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 09:38:14,676 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:14,676 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:14,678 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:14,679 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 09:38:17,681 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:17,681 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:17,682 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:17,682 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:17,683 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 09:38:17,688 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 09:38:17] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 10:07:53,105 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:07:53] "GET / HTTP/1.1" 200 -
+2026-01-03 10:08:01,963 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 10:08:01,970 - __main__ - INFO - File uploaded: uploads\1767415081_My_Resume_1.pdf
+2026-01-03 10:08:02,118 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:02,118 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:02,118 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:02,120 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 10:08:04,137 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:04,137 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:04,139 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:04,139 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 10:08:07,160 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:07,161 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:07,161 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:07,161 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:07,161 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:08:07,224 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:08:07] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 10:10:51,970 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 10:10:51,976 - __main__ - INFO - File uploaded: uploads\1767415251_My_Resume_1.pdf
+2026-01-03 10:10:52,041 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:52,041 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:52,042 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:52,042 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 10:10:54,042 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:54,043 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:54,043 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:54,043 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 10:10:57,044 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:57,044 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:57,044 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:57,044 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:57,045 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:10:57,048 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:10:57] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 10:11:08,527 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:08] "GET / HTTP/1.1" 200 -
+2026-01-03 10:11:08,555 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:08] "GET / HTTP/1.1" 200 -
+2026-01-03 10:11:08,800 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:08] "GET / HTTP/1.1" 200 -
+2026-01-03 10:11:11,220 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:11] "GET / HTTP/1.1" 200 -
+2026-01-03 10:11:18,095 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 10:11:18,101 - __main__ - INFO - File uploaded: uploads\1767415278_My_Resume_1.pdf
+2026-01-03 10:11:18,167 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:18,167 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:18,168 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:18,168 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 10:11:20,170 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:20,170 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:20,171 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:20,171 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 10:11:23,172 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:23,172 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:23,173 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:23,173 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:23,173 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:23,175 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:23] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2026-01-03 10:11:32,588 - __main__ - INFO - Analyze request received. Files: ['resume']
+2026-01-03 10:11:32,597 - __main__ - INFO - File uploaded: uploads\1767415292_My_Resume_1.pdf
+2026-01-03 10:11:32,890 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:32,890 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:32,890 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:32,890 - __main__ - WARNING - Attempt 1 failed. Retrying in 2 seconds...
+2026-01-03 10:11:34,891 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:34,892 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:34,892 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:34,892 - __main__ - WARNING - Attempt 2 failed. Retrying in 3 seconds...
+2026-01-03 10:11:37,893 - __main__ - WARNING - Failed to get model gemini-2.0-flash-exp: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:37,894 - __main__ - WARNING - Failed to get model gemini-1.5-flash: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:37,894 - __main__ - WARNING - Failed to get model gemini-1.5-pro: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:37,894 - __main__ - ERROR - Final attempt failed: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:37,894 - __main__ - ERROR - Validation error: Failed to get any model. Last error: Models.get() takes 1 positional argument but 2 were given
+2026-01-03 10:11:37,896 - werkzeug - INFO - 127.0.0.1 - - [03/Jan/2026 10:11:37] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
